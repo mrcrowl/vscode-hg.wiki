@@ -2,6 +2,7 @@ Welcome to the vscode-hg wiki!
 
 # Contributing
 ## Prerequisites
+* **Node.js**: [Node.js Download page](https://nodejs.org/en/download/)
 * **Mercurial**: [Mercurial SCM Downloads page](https://www.mercurial-scm.org/downloads)
 * **Visual Studio Code**: [Visual Studio Code Downloads page](https://code.visualstudio.com/Download)
 
