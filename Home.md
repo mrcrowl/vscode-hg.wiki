@@ -23,7 +23,7 @@ When updating extension code you will need to restart the VS code running on deb
 ## Linting and Formatting
 Make sure your code is lint-free and formatted before opening a pull request.
 - Install [Prettier - Code formatter extension for VS Code](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) for automatic formatting
-- Run task 'npm: lint' in VS Code to list lint warnings and errors.
+- Run task 'npm: lint' in VS Code to list lint warnings and errors
 
 ## Useful sources
 * [Visual Studio Code - Your First Extension](https://code.visualstudio.com/api/get-started/your-first-extension)
