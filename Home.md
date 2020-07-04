@@ -20,6 +20,11 @@ This will open another version of VS Code in extension debug mode. Here you can 
 
 When updating extension code you will need to restart the VS code running on debug mode. This can be done using the green restart button on the debug menu at the top of the screen or by pressing `Ctrl + Shift + F5`
 
+## Linting and Formatting
+Make sure your code is lint-free and formatted before opening a pull request.
+- Install [Prettier - Code formatter extension for VS Code](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) for automatic formatting
+- Run task 'npm: lint' in VS Code to list lint warnings and errors.
+
 ## Useful sources
 * [Visual Studio Code - Your First Extension](https://code.visualstudio.com/api/get-started/your-first-extension)
 * [Visual Studio Code - Extension Guides](https://code.visualstudio.com/api/extension-guides/overview)
